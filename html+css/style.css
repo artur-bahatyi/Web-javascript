@@ -9,16 +9,58 @@ header {
     background-repeat:no-repeat;
     background-position:center;
     background-size:cover;
-    padding: 20px;
+    padding: 110px 50px 50px 110px;
     margin: auto;
 }
 .p1{
    text-align:center; 
    color: #926239;
     box-sizing:border-box;
+    display:inline-block;
 }
 .button{
     color:#926239;
     box-sizing:border-box;
     text-align: center;
+ 
 }
+footer{
+    display: block;
+    column-count: 3;
+    column-gap: 24px;
+}
+.block-content {
+display: inline-block;
+text-align: center;
+column-width: 280px;
+background-color:#926239;
+color:whitesmoke;
+
+}
+#Block-box{
+   display:block; 
+   text-align: center;
+   column-width: 280px;
+   color:#926239;
+   
+}
+#Block-text{
+ display:block; 
+ text-align: center;
+ column-width: 280px;
+ color:whitesmoke;
+ background-color:#926239;
+}
+#information{
+    display: inline-block;
+    text-align: center;
+    background-color:#926239;
+    color:whitesmoke;
+}
+#content{
+display: inline-block;
+ text-align: center;
+ color:#926239;
+  background-color:whitesmoke;
+}
+
