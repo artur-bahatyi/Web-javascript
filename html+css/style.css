@@ -1,36 +1,55 @@
 h1 {
+padding-top: 20px;
 color: #926239;
-text-align:center;
-
+font-size: 50px;
+text-align: center;
 }
 header {
+   display: block;
     background-image:url("https://viktoriia-fcodetc.github.io/fullscreen-landing-hw/imgs/beachshowcase.jpg");
     height: 100vh;
     background-repeat:no-repeat;
     background-position:center;
     background-size:cover;
-    padding: 110px 50px 50px 110px;
-    margin: auto;
+    text-align: center;
+    color: #926239;
+
+    
 }
-.p1{
-   text-align:center; 
-   color: #926239;
-    box-sizing:border-box;
-    display:inline-block;
+.header{
+    text-align: center;
+    padding-top: 140px;
 }
+body{
+   font-family: Arial, Helvetica, sans-serif;
+}
+
 .button{
     color:#926239;
     box-sizing:border-box;
-    text-align: center;
- 
+    font-size: 25px;
+    border: 1px solid#926239;
+    border-radius: 6px;
+    background-color: transparent;
+    transition: 0.25s ease, color 0.25s ease, transform 0.2s ease;
+    height: auto;
 }
+.button:hover{
+    
+  background-color: #926239;
+  color: #ffffff;
+}
+.button-solid:active {
+  transform: translateY(1px);
+}
+
 footer{
     display: block;
     column-count: 3;
     column-gap: 24px;
 }
 .block-content {
-display: inline-block;
+display: block;
 text-align: center;
 column-width: 280px;
 background-color:#926239;
@@ -61,6 +80,6 @@ color:whitesmoke;
 display: inline-block;
  text-align: center;
  color:#926239;
-  background-color:whitesmoke;
+ background-color:whitesmoke;
 }
 
